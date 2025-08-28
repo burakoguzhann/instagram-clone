@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "133562071093",
+    "project_id": "instagram-clonereal",
+    "storage_bucket": "instagram-clonereal.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:133562071093:android:c02082540ac427886f997c",
+        "android_client_info": {
+          "package_name": "com.example.flutter_cloneinstareal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDy84nuDsgc98uHThEHw8aRwUvRGBN7UnY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
